@@ -102,7 +102,7 @@
     remv = remote -v
     rs = rebase --skip
     rst = reset --hard
-    sat = show --stat
+    sat = show --stat=10000
     sit = commit --squash
     st = status --short --branch
     suri = submodule update --recursive --init
