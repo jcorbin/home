@@ -90,6 +90,7 @@
 !/.config/systemd
 !/.config/telegram-desktop
 !/.config/tmux
+!/.config/umbriel
 !/.config/uwsm
 !/.config/waybar
 !/.config/wezterm
