@@ -1,9 +1,9 @@
 [Desktop Entry]
 Type=Application
-Exec=/home/jcorbin/.config/discord/app-1.0.173/Discord
+Exec=/usr/share/discord/discord
 Hidden=false
 NoDisplay=false
 Name=Discord
-Icon=/home/jcorbin/.config/discord/app-1.0.173/discord.png
+Icon=/home/jcorbin/.config/discord/app-1.0.176/discord.png
 Comment=Text and voice chat for gamers.
 X-GNOME-Autostart-enabled=true
