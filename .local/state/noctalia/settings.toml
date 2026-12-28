@@ -296,6 +296,7 @@ launch_apps_as_systemd_services = true
 niri_overview_type_to_launch_enabled = true
 polkit_agent = true
 time_format = "{:%H:%M:%S}"
+umbriel_audio_provider_enabled = true
 
     [shell.launcher]
     compact = true
