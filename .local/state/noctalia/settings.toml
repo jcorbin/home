@@ -106,6 +106,9 @@ start = [ "clock", "weather", "group:g5", "group:g6", "group:g4", "group:g3" ]
     opacity = 0.6000000238418579
     padding = 4.0
 
+[brightness]
+enable_ddcutil = true
+
 [control_center.calendar]
 show_week_numbers = true
 
